@@ -201,7 +201,4 @@ If you use this work, please cite:
 - [LaMa: Resolution-robust Large Mask Inpainting with Fourier Convolutions](https://arxiv.org/abs/2109.07161)
 - Center for Informatics Science (CIS), Nile University
 
-## Contact
 
-Corresponding author: Sahar Selim (sselim@nu.edu.eg)
-First author: Alaa Khaled (alaa.khaled2277@nu.edu.eg)
